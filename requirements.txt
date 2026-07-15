@@ -1,0 +1,12 @@
+# Core scientific stack for scripts/ and figures/
+numpy
+pandas
+matplotlib
+scipy
+Pillow
+opencv-python
+pyyaml
+openpyxl
+torch
+# Ultralytics YOLOv8 (apply the FG-CBAM changes from ultralytics-patch/):
+ultralytics==8.4.27
